@@ -1,0 +1,52 @@
+{
+  "fields": [
+    {
+      "name": "window_start",
+      "type": "TIMESTAMP",
+      "mode": "REQUIRED",
+      "description": "Inicio de la ventana de tiempo (Fixed Window 60s)"
+    },
+    {
+      "name": "window_end",
+      "type": "TIMESTAMP",
+      "mode": "REQUIRED",
+      "description": "Fin de la ventana de tiempo"
+    },
+    {
+      "name": "category",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Categoría del producto"
+    },
+    {
+      "name": "country",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "País del cliente"
+    },
+    {
+      "name": "total_orders",
+      "type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Número total de órdenes en la ventana"
+    },
+    {
+      "name": "total_revenue",
+      "type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Revenue total en USD en la ventana"
+    },
+    {
+      "name": "avg_order_value",
+      "type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Valor promedio de orden en la ventana"
+    },
+    {
+      "name": "max_order_value",
+      "type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Valor máximo de orden en la ventana"
+    }
+  ]
+}

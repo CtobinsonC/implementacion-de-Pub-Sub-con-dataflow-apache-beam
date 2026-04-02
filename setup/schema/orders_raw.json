@@ -1,0 +1,88 @@
+{
+  "fields": [
+    {
+      "name": "order_id",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Identificador único de la orden"
+    },
+    {
+      "name": "customer_id",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Identificador del cliente"
+    },
+    {
+      "name": "product_id",
+      "type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Identificador del producto"
+    },
+    {
+      "name": "product_name",
+      "type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Nombre del producto"
+    },
+    {
+      "name": "category",
+      "type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Categoría del producto"
+    },
+    {
+      "name": "quantity",
+      "type": "INTEGER",
+      "mode": "REQUIRED",
+      "description": "Cantidad comprada"
+    },
+    {
+      "name": "unit_price",
+      "type": "FLOAT",
+      "mode": "REQUIRED",
+      "description": "Precio unitario en USD"
+    },
+    {
+      "name": "total_amount",
+      "type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Monto total calculado por Beam (quantity * unit_price)"
+    },
+    {
+      "name": "order_size",
+      "type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Clasificación: small (<50), medium (50-500), large (>500)"
+    },
+    {
+      "name": "country",
+      "type": "STRING",
+      "mode": "NULLABLE",
+      "description": "País del cliente"
+    },
+    {
+      "name": "payment_method",
+      "type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Método de pago"
+    },
+    {
+      "name": "event_timestamp",
+      "type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Timestamp del evento original"
+    },
+    {
+      "name": "processed_at",
+      "type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Timestamp de procesamiento en el pipeline"
+    },
+    {
+      "name": "is_valid",
+      "type": "BOOLEAN",
+      "mode": "NULLABLE",
+      "description": "Indica si el registro pasó la validación"
+    }
+  ]
+}

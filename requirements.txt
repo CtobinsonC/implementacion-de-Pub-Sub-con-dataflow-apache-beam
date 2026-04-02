@@ -1,0 +1,18 @@
+# ============================================================
+# requirements.txt — Dependencias del Lab Pub/Sub → Dataflow → BigQuery
+# Instalar con: pip install -r requirements.txt
+# ============================================================
+
+# Apache Beam con soporte para GCP (incluye Dataflow runner + Pub/Sub + BigQuery)
+apache-beam[gcp]==2.62.0
+
+# Google Cloud SDK Python
+google-cloud-pubsub==2.27.1
+google-cloud-bigquery==3.31.0
+google-cloud-storage==2.19.0
+
+# Generación de datos falsos para el publisher
+faker==37.1.0
+
+# Utilidades
+python-dotenv==1.1.0
